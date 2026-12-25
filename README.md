@@ -244,6 +244,7 @@ Browse the six examples on the [website](https://tracevista.pages.dev/). To run 
 
 TraceVista pairs a **React Flow viewer** with a **trajectory conversion skill**. A shared JSON format connects them, so new agents and tasks can bring their own adapters, annotations, and examples.
 
+- [Technical report details](docs/REPORT-SYSTEM.md) — file structure, models, preparation costs, and data sent to providers.
 - [Viewer guide](docs/VIEWER.md) — Map, Story, playback, chat, and model connections.
 - [State graph format](skills/tracevista-skill/references/state-graph.md) — states, actions, transitions, and evidence.
 - [Reading layer](skills/tracevista-skill/references/reading-layer.md) — summaries, turning points, and decision links.
