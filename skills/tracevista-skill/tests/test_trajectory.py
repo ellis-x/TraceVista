@@ -138,6 +138,23 @@ class TimelineTests(unittest.TestCase):
         ):
             with self.subTest(value=value),self.assertRaises(ValueError): extract.extract(json.dumps(value))
 
+    def test_pi_tool_results_keep_their_own_names(self):
+        rows=[
+            {'type':'message_end','message':{'role':'assistant','content':[
+                {'type':'toolCall','id':'a','name':'read','arguments':{}},
+                {'type':'toolCall','id':'b','name':'bash','arguments':{}}]}},
+            {'type':'message_end','message':{'role':'toolResult','toolCallId':'b',
+                'toolName':'bash','isError':True,'content':[{'type':'text','text':'exit 1'}]}},
+            {'type':'message_end','message':{'role':'toolResult','toolCallId':'a',
+                'toolName':'read','content':[{'type':'text','text':'contents'}]}},
+            {'type':'message_end','message':{'role':'toolResult','toolCallId':'c',
+                'content':[{'type':'text','text':'no name'}]}},
+        ]
+        events,_,fmt=extract.extract(jsonl(rows))
+        self.assertEqual(fmt,'pi')
+        results=[(e['call_id'],e['tool'],e['error']) for e in events if e['kind']=='result']
+        self.assertEqual(results,[('b','bash',True),('a','read',False),('c',None,False)])
+
     def test_codex_final_usage_and_unfinished(self):
         events,tokens,fmt=extract.extract(jsonl([
             {'type':'item.started','item':{'id':'x','type':'command_execution','command':'sleep 10'}},
