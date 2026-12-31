@@ -248,12 +248,14 @@ TraceVista 由一个 **React Flow 查看器** 和一个 **轨迹转换 skill** �
 如果你在工作中使用了 TraceVista，欢迎引用：
 
 ```bibtex
-@misc{yang2026tracevista,
-  author = {Wanqi Yang and Xia Chen and Qilong Huang and Mei Xie and André Borrmann and Shiwei Liu},
-  title = {{TraceVista}: Understanding Agent Trajectories Through Hierarchical Exploration and Evidence-Grounded Dialogue},
-  year = {2026},
-  note = {Technical report},
-  howpublished = {\url{https://github.com/Superone77/TraceVista}}
+@misc{yang2026tracevistaunderstandingagenttrajectories,
+      title={TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression},
+      author={Wanqi Yang and Xia Chen and Mei Xie and Yutao Bai and Qilong Huang and Junqi Chen and André Borrmann and Shiwei Liu},
+      year={2026},
+      eprint={2612.47526},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2612.47526},
 }
 ```
 

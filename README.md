@@ -258,12 +258,14 @@ Have an interesting trajectory or an idea for the viewer? [Open an issue](https:
 If you use TraceVista in your work, please cite:
 
 ```bibtex
-@misc{yang2026tracevista,
-  author = {Wanqi Yang and Xia Chen and Qilong Huang and Mei Xie and André Borrmann and Shiwei Liu},
-  title = {{TraceVista}: Understanding Agent Trajectories Through Hierarchical Exploration and Evidence-Grounded Dialogue},
-  year = {2026},
-  note = {Technical report},
-  howpublished = {\url{https://github.com/Superone77/TraceVista}}
+@misc{yang2026tracevistaunderstandingagenttrajectories,
+      title={TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression},
+      author={Wanqi Yang and Xia Chen and Mei Xie and Yutao Bai and Qilong Huang and Junqi Chen and André Borrmann and Shiwei Liu},
+      year={2026},
+      eprint={2612.47526},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2612.47526},
 }
 ```
 
