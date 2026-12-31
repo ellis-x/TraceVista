@@ -328,7 +328,10 @@ def extract(text, fmt=None):
                 if not isinstance(c,dict): continue
                 if c.get('type') in ('text','thinking'):
                     kind = 'thinking' if c['type']=='thinking' else 'note' if role=='assistant' else 'result' if role=='toolResult' else 'user'
-                    add(row,kind,c.get('text') or c.get('thinking',''),error=bool(msg.get('isError')),block=bi,call_id=msg.get('toolCallId'))
+                    tool = msg.get('toolName') if kind == 'result' else None
+                    add(row,kind,c.get('text') or c.get('thinking',''),
+                        tool=tool if isinstance(tool,str) else None,
+                        error=bool(msg.get('isError')),block=bi,call_id=msg.get('toolCallId'))
                 elif c.get('type')=='toolCall': add(row,'call',compact(c.get('arguments',{})),tool=c.get('name'),call_id=c.get('id'),block=bi)
     if fmt == 'codex-exec':
         for row,item,start_tokens in calls.values():
