@@ -2,13 +2,14 @@
 
 # TraceVista
 
-**看懂你的 Agent。**
+**面向 Agent 轨迹的分层认知压缩**
 
-看懂复杂的 agent 轨迹。<br/>
+看懂你的 Agent。<br/>
 先看全貌，再展开细节，遇到疑点就核对原始证据。
 
 适用于编程、研究和创作类任务。
 
+[![arXiv:2612.47526](https://img.shields.io/badge/arXiv-2612.47526-b31b1b.svg)](https://arxiv.org/abs/2612.47526)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Verify](https://github.com/Superone77/TraceVista/actions/workflows/verify.yml/badge.svg)](https://github.com/Superone77/TraceVista/actions/workflows/verify.yml)
 [![Live demo](https://img.shields.io/badge/demo-tracevista.pages.dev-black.svg)](https://tracevista.pages.dev/)
@@ -35,7 +36,9 @@ Andrej Karpathy 提出，我们会花更多时间理解模型的输出。但在�
 
 这些没有得到回答的问题不断积累，变成**认知债务**，让项目越来越难审查、修改和维护。
 
-**这就是我们做 TraceVista 的原因。** 先看全貌，再展开细节，遇到说不通的地方，就回到证据里核对。
+**这就是我们做 TraceVista 的原因。** 它采用**分层认知压缩（Hierarchical Cognitive Compression）**，把冗长的运行轨迹整理成详略不同、相互关联的摘要。每条摘要都能追溯到原始记录。
+
+你可以先看全貌，再按需展开与你的问题相关的步骤。遇到说不通的地方，就回到原始记录里核对。
 
 - 🗺️ [**看清决策地图。**](#看清决策地图) 追踪探索过的方案、失败、转向和版本历史。
 - 🔍 [**逐层展开细节。**](#逐层展开细节) 从系统状态深入到工作阶段、动作和原始记录，再返回上层，保留阅读位置。
